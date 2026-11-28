@@ -1,6 +1,7 @@
 import './style.css';
 import { renderAboutPage } from './pages/about';
 import { renderCatalog } from './pages/catalog';
+import { renderCartPage } from './pages/cart';
 const routes = ['about', 'catalog', 'cart'];
 
 function navigate() {
@@ -20,6 +21,7 @@ function navigate() {
     if (hash === 'about') renderAboutPage();
     // Для catalog и cart рендер сделаем позже, когда будут данные
     if (hash === 'catalog') renderCatalog();
+    if (hash === 'cart') renderCartPage();
   }
 
   document.querySelectorAll('.nav-link').forEach((el) => el.classList.remove('active'));

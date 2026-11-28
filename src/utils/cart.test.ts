@@ -1,12 +1,16 @@
 import { describe, it, expect } from 'vitest';
 import { calculateCart, type CartItem } from './cart';
+import { BookCategory } from '../data/books';
 
 const createMockItem = (id: number, price: number, quantity: number): CartItem => ({
-  product: {
+  book: {
     id,
     title: `Книга ${id}`,
-    category: 'Фэнтези',
+    author: 'тестовый автор',
+    category: BookCategory.Fantasy,
     price,
+    image: '/test.png',
+    description: 'Тестовое описание',
   },
   quantity,
 });
