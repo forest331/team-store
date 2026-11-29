@@ -1,6 +1,7 @@
 import { books, Book, BookCategory } from '../data/books';
 import { createElement } from '../utils/dom';
 import { applyBookFilters, FilterState, SortDirection } from '../utils/filters';
+import { addToCart } from './cart';
 
 export function createBookCard(book: Book): HTMLElement {
   const card = createElement('li', 'catalog__card card');
@@ -25,7 +26,7 @@ export function createBookCard(book: Book): HTMLElement {
 
   addButton.addEventListener('click', (event) => {
     event.stopPropagation();
-    // Позже добавим логику добавления в корзину
+    addToCart(book);
   });
 
   card.addEventListener('click', (event) => {

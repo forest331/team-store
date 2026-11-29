@@ -1,13 +1,7 @@
-// Временные типы, в дальнейшем напарник их сделает в src/types.ts
-export type Product = {
-  id: number;
-  title: string;
-  category: 'Российская классика' | 'Фэнтези';
-  price: number;
-};
+import { Book } from '../data/books';
 
 export type CartItem = {
-  product: Product;
+  book: Book;
   quantity: number;
 };
 
@@ -19,7 +13,7 @@ export type CartTotals = {
 
 export function calculateCart(items: CartItem[], promoCode: string = ''): CartTotals {
   const subtotal = items.reduce((sum, item) => {
-    return sum + item.product.price * item.quantity;
+    return sum + item.book.price * item.quantity;
   }, 0);
 
   let discount = 0;
