@@ -52,4 +52,11 @@ describe('calculateCart', () => {
     expect(result.discount).toBe(100);
     expect(result.total).toBe(900);
   });
+  it('должно корректно отрабатывать промокод в разных регистрах и с прабелами ', () => {
+    const items = [createMockItem(1, 1000, 1)];
+    const result = calculateCart(items, '  SALe10 ');
+    expect(result.subtotal).toBe(1000);
+    expect(result.discount).toBe(100);
+    expect(result.total).toBe(900);
+  });
 });
