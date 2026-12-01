@@ -10,7 +10,7 @@
 - **Деплой приложения:** <https://forest331.github.io/team-store/#/about>
 - **Общий репозиторий:** <https://github.com/forest331/team-store>
 - **Доска задач:** <https://github.com/users/forest331/projects/1>
-- **Запись интервью:** <https://ссылка-на-видео>
+- **Запись интервью:** <https://drive.google.com/file/d/1PBdWuuT4wQKKft-cK-eJBI4BPqoh0oJs/view>
 
 ## О приложении
 
